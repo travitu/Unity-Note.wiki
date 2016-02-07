@@ -1,13 +1,13 @@
 # uGUI Tips
 
 ### Imageのalphaを変更する
-Hierarchy
+**Hierarchy**
 ```
 Main Camera
 Canvas
 - TestImage
 ```
-
+**Script**
 ```C#
 using UnityEngine;
 using System.Collections;
@@ -24,13 +24,14 @@ image.color = currentColor;
 
 ***
 ### Canvas内のComponentの子のComponentを取得し、表示or非表示を行う
-Hierarchy
+**Hierarchy**
 ```
 Main Camera
 Canvas
 - ChildA(Image)
 - - ChildB(Image)
 ```
+**Script**
 ```C#
 using UnityEngine;
 using System.Collections;
