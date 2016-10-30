@@ -38,11 +38,11 @@ public class SampleManager : SingletonMonoBehaviour<SampleManager> {
 		
 		if (this != GetInstance) {
 
-			Destroy (this);
+			Destroy (this);  // Destroyを利用する側で実装する。
 			return;
 		}
 
-		DontDestroyOnLoad (this.gameObject);
+		DontDestroyOnLoad (this.gameObject); // DontDestroyOnLoadは利用するクラスに応じて使う。
 	}
 
 	void Start () {}
