@@ -1,4 +1,4 @@
-ジェネリックを使ったシングルトン
+## ジェネリックを使ったシングルトン
 
 ```c#
 using UnityEngine;
@@ -24,5 +24,29 @@ public class SingletonMonoBehaviour<T> : MonoBehaviour where T : MonoBehaviour {
 			return instance;
 		}
 	}
+}
+```
+
+### 使用例
+
+```c#
+using UnityEngine;
+
+public class SampleManager : SingletonMonoBehaviour<SampleManager> {
+
+	void Awake () {
+		
+		if (this != GetInstance) {
+
+			Destroy (this);
+			return;
+		}
+
+		DontDestroyOnLoad (this.gameObject);
+	}
+
+	void Start () {}
+	
+	void Update () {}
 }
 ```
