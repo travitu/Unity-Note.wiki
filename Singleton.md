@@ -29,6 +29,8 @@ public class SingletonMonoBehaviour<T> : MonoBehaviour where T : MonoBehaviour {
 
 ### 使用例
 
+シングルトンでxxManager的なクラスを作る
+
 ```c#
 using UnityEngine;
 
@@ -50,3 +52,7 @@ public class SampleManager : SingletonMonoBehaviour<SampleManager> {
 	void Update () {}
 }
 ```
+
+### インスタンスの生成方法
+
+`SampleManager manager = SampleManager.GetInstance;`
